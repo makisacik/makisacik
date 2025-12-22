@@ -7,6 +7,10 @@ Building user-centric, scalable, and aesthetically pleasing mobile apps.
 
 ## 📱 Apps I’ve Published on the App Store
 
+### **Secure Folder — Photo Vault**
+Private photo and file vault to lock and hide sensitive photos, videos, notes, and files using PIN or biometric protection, with decoy vaults and intruder alerts for enhanced privacy.  
+🔗 App Store: https://apps.apple.com/us/app/secure-folder-photo-vault-app/id6755857874
+
 ### **Routiné — AI Skincare Routine**
 Personalised skincare routine with AI analysis, insights, and recommendations.  
 🔗 App Store: https://apps.apple.com/us/app/routin%C3%A9-ai-skincare-routine/id6753950758
@@ -36,7 +40,7 @@ Daily anxiety test, insights, breathing exercises, and wellness tools.
 ## 💼 Experience
 
 ### **Independent iOS Developer** — Feb 2025 · Present  
-- Designed and launched **three fully featured iOS apps** using SwiftUI, Combine, and Core Data.  
+- Designed and launched **four fully featured iOS apps** using SwiftUI, Combine, and Core Data.  
 - Achieved **100% crash-free sessions** across apps.  
 - Built modular REST API layers and integrated GPT-based AI workflows.  
 - Implemented CI/CD automation using **GitHub Actions** and **Fastlane**.  
