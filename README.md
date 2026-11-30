@@ -8,14 +8,14 @@ Building user-centric, scalable, and aesthetically pleasing mobile apps.
 ## 📱 Apps I’ve Published on the App Store
 
 ### **Secure Folder: Privacy Vault**
-Secure Folder: Privacy Vault holds private photos, videos and files on the iPhone, outside the Photos library. Nothing you add is uploaded, and there is no sign-up. You unlock with your PIN or with Face ID.  
+Secure Folder is an iPhone photo vault app with a disguised icon and a decoy vault, so private photos stay hidden even if someone asks for your PIN. Nothing you add is uploaded, and there is no sign-up. You unlock with your PIN or with Face ID.  
 🔗 Website: https://getsecurefolder.com  
-🔗 App Store: https://apps.apple.com/app/id6755857874
+🔗 App Store: https://apps.apple.com/app/apple-store/id6755857874?pt=123457072&ct=gh-bio&mt=8
 
 ### **Log Cam: RAW 4K Video Camera**
-Log Cam: RAW 4K Video Camera records high-quality log and RAW footage on iPhone for beginners and professionals, with manual controls on an easy-to-use screen. It is free for 10 days with no card. One purchase after that keeps recording open.  
+Log Cam is an iPhone camera app that shoots stabilized log and RAW video, even on iPhones without Apple Log, for filmmakers at every level. It is free for 10 days with no card. One purchase after that keeps recording open.  
 🔗 Website: https://logcamvideo.com  
-🔗 App Store: https://apps.apple.com/app/id6801277572
+🔗 App Store: https://apps.apple.com/app/apple-store/id6801277572?pt=123457072&ct=gh-bio&mt=8
 
 ### **Routiné — AI Skincare Routine**
 Personalised skincare routine with AI analysis, insights, and recommendations.  
