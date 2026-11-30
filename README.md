@@ -13,7 +13,7 @@ Secure Folder is an iPhone photo vault app with a disguised icon and a decoy vau
 🔗 App Store: https://apps.apple.com/app/apple-store/id6755857874?pt=123457072&ct=gh-bio&mt=8
 
 ### **Log Cam: RAW 4K Video Camera**
-Log Cam is an iPhone camera app that shoots stabilized log and RAW video, even on iPhones without Apple Log, for filmmakers at every level. It is free for 10 days with no card. One purchase after that keeps recording open.  
+Log Cam is an iPhone camera app that shoots stabilized log and RAW video for filmmakers at every level. No Pro model needed for log. It is free for 10 days with no card. One purchase after that keeps recording open.  
 🔗 Website: https://logcamvideo.com  
 🔗 App Store: https://apps.apple.com/app/apple-store/id6801277572?pt=123457072&ct=gh-bio&mt=8
 
